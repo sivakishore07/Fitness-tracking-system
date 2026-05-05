@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    background: linear-gradient(135deg,#ff758c,#ff7eb3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+input{
+    display:block;
+    margin:10px;
+    padding:10px;
+}
+button{
+    padding:10px;
+    background:#ff758c;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h2>Admin Login</h2>
+
+<form action="admin_login.php" method="POST">
+<input name="username" placeholder="Username">
+<input type="password" name="password" placeholder="Password">
+<button name="login">Login</button>
+</form>
+
+</div>
+
+</body>
+</html>
